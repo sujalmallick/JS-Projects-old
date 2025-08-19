@@ -1,0 +1,36 @@
+*{
+    padding:0;
+    margin:0;
+}
+#navbar{
+    height:40px;
+    background-color:#0f1111;
+    color:whitesmoke;
+}
+#logo{
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    padding:10px ;
+}
+button{
+    background-color: #ffffff;
+}
+a{
+    margin-right:200px;
+    padding:40px 20px;
+    box-sizing: content-box;
+}body{
+    background-image: url("stock.jpg");
+    background-size:cover;
+}
+footer{
+    color:white;
+    background-color:#91745c ;
+    text-align: center;
+    height:40px;
+    width:100vw;
+    position:absolute;
+    bottom: 0px;
+  
+  
+}

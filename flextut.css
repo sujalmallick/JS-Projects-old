@@ -1,0 +1,65 @@
+.flex-container{
+    display:flex;
+    flex-direction: column;
+}
+.box{
+    display: flex;
+    font-size: 4vh;
+    border-radius: 5px;
+    color: white;
+}
+.r1{
+    background-color: chocolate;
+    border-radius: 5px;
+    margin: .1em;
+    padding: .3em;
+    width:33%;
+    height:210px;
+}
+
+#r2{
+    background-color: chocolate;
+    border-radius: 5px;
+    margin: .1em;
+    padding: .3em;
+    width:25%;
+    height:50px;
+}
+#r3{
+    width:20%;
+    height:50px;
+    background-color: chocolate;
+    border-radius: 5px;
+    margin: .1em;
+    padding: .3em;
+}
+.inner{
+    display: flex;
+    font-size: 4vh;
+    border-radius: 5px;
+    color: white;
+}
+.i1{
+    background-color:darksalmon;
+    border-radius: 5px;
+    margin: .1em;
+    padding: .3em;
+    width:33%;
+    
+}
+.i2{
+    background-color:darksalmon;
+    border-radius: 5px;
+    margin: .1em;
+    padding: .3em;
+    width:25%;
+    
+}
+.i3{
+    background-color:darksalmon;
+    border-radius: 5px;
+    margin: .1em;
+    padding: .3em;
+    width:20%;
+    
+}
